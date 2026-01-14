@@ -1,4 +1,4 @@
-# AST-Sprechererkennung
+# Sprechererkennung
 
 >⚠️ Status: Studentisches Projekt (Work in Progress) 
 > Dieses Repository zeigt den aktuellen Entwicklungsstand eines Projekts aus dem [5 Semester/ WS2025/26].
